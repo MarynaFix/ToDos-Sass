@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    
+      <div id="date">
+        <div class="day-big"></div>
+        <div class="date-small"></div>
+      </div>
+      <form class="searchForm">
+        <input class="searchInput" type="text" placeholder="Search" />
+        <img
+          src="images/search_24dp_666666_FILL0_wght400_GRAD0_opsz24.svg"
+          alt="search"
+        />
+      </form>
+      <div class="btnContainer">
+        <button class="allBtn filterBtn">All</button>
+        <button class="aktiveBtn filterBtn">Aktive</button>
+        <button class="compBtn filterBtn">Completed</button>
+      </div>
+      <ul class="todo-list">
+        <li class="todo-item">
+          <label class="todo-checkbox">
+            <input type="checkbox" />
+            <span class="custom-checkbox"></span>
+          </label>
+        </li>
+      </ul>
+      <div class="editContainer">
+        <img
+          id="edit"
+          src="images/edit_24dp_1F182A_FILL0_wght400_GRAD0_opsz24.svg"
+          alt="edit"
+        />
+      </div>
+      <div class="openSheet">
+        <div class="sheetContent">
+        <div class="dragHandle">
+          <img src="images/Drag handle.svg" alt="drag">
+        </div>
+          <input id="description" type="text" placeholder="Description">
+          <input id="taskDate" type="datetime-local" />
+          <label class="toggle">
+            <span>Remind me</span>
+            <input type="checkbox" checked />
+          </label>
+           <div class="actions">
+            <button class="add">Add</button>
+            <button class="cancel" id="closeSheet">Cancel</button>
+        </div>
+      </div>
+   
+  </body>
+  <script src="scripts/script.js"></script>
+</html>
